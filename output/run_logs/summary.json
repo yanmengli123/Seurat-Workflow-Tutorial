@@ -1,0 +1,82 @@
+﻿[
+    {
+        "file":  "0.Sort_10X.R",
+        "exit_code":  0,
+        "log":  "output\\run_logs\\0.Sort_10X.R.log"
+    },
+    {
+        "file":  "1.Data_Reading_multiple.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\1.Data_Reading_multiple.R.log"
+    },
+    {
+        "file":  "2.Data_Doublet_ Optional.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\2.Data_Doublet__Optional.R.log"
+    },
+    {
+        "file":  "2.Data_QC.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\2.Data_QC.R.log"
+    },
+    {
+        "file":  "2.Data_QC_pct.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\2.Data_QC_pct.R.log"
+    },
+    {
+        "file":  "3.Data_CellCycle_Optional.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\3.Data_CellCycle_Optional.R.log"
+    },
+    {
+        "file":  "3.Data_Normalize.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\3.Data_Normalize.R.log"
+    },
+    {
+        "file":  "4.Dimensionality_Reduction.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\4.Dimensionality_Reduction.R.log"
+    },
+    {
+        "file":  "4.Dimensionality_Reduction_harmony.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\4.Dimensionality_Reduction_harmony.R.log"
+    },
+    {
+        "file":  "5.Annotation_Auto.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\5.Annotation_Auto.R.log"
+    },
+    {
+        "file":  "5.Annotation_Manual.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\5.Annotation_Manual.R.log"
+    },
+    {
+        "file":  "6.1 scRNA_DEG_by_Group.r",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\6.1_scRNA_DEG_by_Group.r.log"
+    },
+    {
+        "file":  "6.2 scRNA_DEG_by_Subtype.r",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\6.2_scRNA_DEG_by_Subtype.r.log"
+    },
+    {
+        "file":  "7.DEG_GO_KEGG.R",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\7.DEG_GO_KEGG.R.log"
+    },
+    {
+        "file":  "8.1 CellChat_Single.r",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\8.1_CellChat_Single.r.log"
+    },
+    {
+        "file":  "8.2 CellChat_Group.r",
+        "exit_code":  1,
+        "log":  "output\\run_logs\\8.2_CellChat_Group.r.log"
+    }
+]
